@@ -1,0 +1,16 @@
+# Dependencies
+node_modules/
+package-lock.json  # Optional: Keep this if you want to lock versions, but remove if it's causing issues
+yarn.lock
+
+# Next.js build output
+.next/
+out/
+
+# Environment variables
+.env
+.env.local
+
+# System files
+.DS_Store
+Thumbs.db
